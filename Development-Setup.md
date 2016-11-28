@@ -21,7 +21,7 @@ required submodules which you will also find in the
 want to make sure to install it as well.
 When using the online installer, make sure the option to install
 QtWebEngine is selected. You will find further details about the
-supported webengines in the section "3. Slime Engine".
+supported webengines in the [section about slime engine](#3-slimeengine).
 
 After installing Qt, you also need to build and install some supporting
 libraries:
