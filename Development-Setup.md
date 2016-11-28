@@ -202,4 +202,4 @@ If you run into any problems, don't hesitate to [get in touch][wiki-contact].
 [oxide-launchpad]: https://launchpad.net/oxide
 [qtwebengine-qt-code]: http://code.qt.io/cgit/qt/qtwebengine.git/
 [liri-browser-github-build]: https://github.com/lirios/browser#build
-[wiki-contact]: Contact.md
+[wiki-contact]: Contact
