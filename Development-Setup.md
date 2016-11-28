@@ -23,7 +23,7 @@ When using the online installer, make sure the option to install
 QtWebEngine is selected. You will find further details about the
 supported webengines in the [section about slime engine](#3-slimeengine).
 
-After installing Qt, you also need to build and install some supporting
+After installing Qt, you also need to build and install some additional
 libraries:
 
 ### 2. Fluid
@@ -35,7 +35,7 @@ You will have to build fluid yourself on your development machine.
 For that, you'll need to have [Git][git-scm-com], [CMake][cmake-org] and
 [Extra CMake Modules (ECM)][ecm-docs] installed.
 
-If you're using Ubuntu, you can skim this section and use
+If you're using Ubuntu, you can skim over this section and use
 [this setup script][fluid-ubuntu-setup-gist] instead.
 
 On Ubuntu you can install those with the following command:
