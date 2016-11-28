@@ -165,7 +165,7 @@ Add `CONFIG+=QTWEBENGINE_ENABLED` to the "Additional arguments" field.
 This will configure the browser to build against QtWebEngine. If you want to
 use Oxide, simply remove this configuration argument.
 
-![QtCreator Project Configuration][qtcreator_project_config.png]
+![QtCreator Project Configuration](images/qtcreator_project_config.png)
 
 Now, simply press the green run button and the project should build and run.
 
