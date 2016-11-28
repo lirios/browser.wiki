@@ -176,7 +176,7 @@ qmake .. CONFIG+=QTWEBENGINE_ENABLED
 make
 ```
 If you're using a custom Qt installation, remember to specify the complete
-path to Qt, e.g.:
+path to qmake, e.g.:
 ```
 ~/Qt/5.X/gcc_64/bin/qmake .. CONFIG+=QTWEBENGINE_ENABLED
 ```
