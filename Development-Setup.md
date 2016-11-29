@@ -6,7 +6,7 @@ This guide leads you through setting up your development environment.
 Liri Browser builds upon a certain set of dependencies you need to
 install in order to hack on it:
 
-### 1. Qt:
+### 1. Qt
 [Qt][qt-io] is a framework for cross-platform application development and
 device creation. If you're on GNU/Linux, your distribution most probably
 provides Qt packages. Some distributions like Ubuntu or Debian unfortunately
