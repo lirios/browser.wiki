@@ -11,7 +11,6 @@ across Liri OS.
 ## Releases
 We use [Projects][liri-browser-projects] to manage our browser releases:
 * Columns (e.g.): Discussion, TODO, In Progress, In Review, Done
-* Only issue or note cards (no pull requests)
 * Closed issues only in column "Done"
 
 Our version numbers follow [Semantic Versioning][semver-org].
