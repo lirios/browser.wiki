@@ -1,6 +1,6 @@
 # Shortcuts
 
-Liri Browser is using Qt's [StandardKey][qt-doc-standardkey]s to offer platform independent keyboard shortcuts.
+Liri Browser is using Qt's [magic][qt-doc-standardkey] to offer platform independent keyboard shortcuts.
 However, this is a list of shortcuts which should work on all platforms:
 
 | Action    | Shortcut    |
