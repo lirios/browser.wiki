@@ -20,9 +20,7 @@ required submodules which you will also find in the
 [QtCreator][qt-io-ide] is the preferred IDE for Qt, so you will probably
 want to make sure to install it as well.
 When using the online installer, make sure the option to install
-QtWebEngine is selected. You will find further details about the
-supported webengines in the [section about slime engine](#3-slimeengine).
-
+QtWebEngine is selected.
 After installing Qt, you also need to build and install some additional
 libraries:
 
@@ -106,41 +104,6 @@ make install  # use sudo if necessary
 You'll find further information about the setup process for Fluid in the
 [relevant section of its readme][fluid-github-installation].
 
-### 3. SlimeEngine
-[SlimeEngine][slime-engine-github] is a fairly simple QML wrapper to support
-both [QtWebEngine][qtwebengine-qt-code] and
-[Oxide][oxide-launchpad] WebViews using one QML API.
-Both Oxide and QtWebEngine are web engine libraries based on Chromium.
-QtWebEngine is an official part of Qt while Oxide is developed by Canonical
-and is mostly used on Ubuntu platforms only.
-You should concentrate on QtWebEngine for the beginning.
-So make sure to install it through your system repositories or by using the
-Qt Maintenance Tool if you installed Qt using the online installer.
-
-Then, start again with cloning the repository:
-```
-git clone https://github.com/tim-sueberkrueb/slime-engine
-cd slime-engine # and switch to the directory
-```
-Create the build directory:
-```
-mkdir build
-cd build    # and switch to it
-```
-Run `qmake`, which is a Makefile generator for Qt. If you are using
-a Qt installation provided by your system, simply run:
-```
-qmake ..
-```
-When using a custom Qt installation:
-```
-<qt_install_dir>/<qt_platform>/bin/qmake ..
-```
-for example
-```
-~/Qt/5.X/gcc_64/bin/qmake ..
-```
-
 ## Build and Development Setup
 Now to the subject in hand: Let's get ready for hacking on the browser.
 
@@ -158,14 +121,6 @@ cd browser    # and switch to the directory
 Once done, open QtCreator and open the file `liri-browser.pro`. This is
 the main project file.
 QtCreator will then guide you through creating a build kit.
-
-Go to the "Projects" tab and expand the "qmake" item below "Build Steps".
-Add `CONFIG+=QTWEBENGINE_ENABLED` to the "Additional arguments" field.
-
-This will configure the browser to build against QtWebEngine. If you want to
-use Oxide, simply remove this configuration argument.
-
-![QtCreator Project Configuration](images/qtcreator_project_config.png)
 
 Now, simply press the green run button and the project should build and run.
 
@@ -198,7 +153,6 @@ If you run into any problems, don't hesitate to [get in touch][wiki-contact].
 [ecm-docs]: https://api.kde.org/ecm/manual/ecm.7.html
 [git-scm-com]: https://git-scm.com/
 [cmake-org]: https://cmake.org/
-[slime-engine-github]: https://github.com/tim-sueberkrueb/slime-engine
 [oxide-launchpad]: https://launchpad.net/oxide
 [qtwebengine-qt-code]: http://code.qt.io/cgit/qt/qtwebengine.git/
 [liri-browser-github-build]: https://github.com/lirios/browser#build
