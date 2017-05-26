@@ -98,13 +98,13 @@ Now, simply press the green run button and the project should build and run.
 You can perform the same steps in the command line as well:
 ```
 mkdir build && cd build
-qmake .. CONFIG+=QTWEBENGINE_ENABLED
+qmake ..
 make
 ```
 If you're using a custom Qt installation, remember to specify the complete
 path to qmake, e.g.:
 ```
-~/Qt/5.X/gcc_64/bin/qmake .. CONFIG+=QTWEBENGINE_ENABLED
+~/Qt/5.X/gcc_64/bin/qmake ..
 ```
 You'll find further information in the
 [relevant readme section][liri-browser-github-build].
