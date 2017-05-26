@@ -30,16 +30,6 @@ building fluid and dynamic applications. Fluid not only provides fundamental
 user interface components the browser builds upon but offers a decent set
 of useful helper classes which make your life easier.
 You will have to build fluid yourself on your development machine.
-For that, you'll need to have [Git][git-scm-com], [CMake][cmake-org] and
-[Extra CMake Modules (ECM)][ecm-docs] installed.
-
-If you're using Ubuntu, you can skim over this section and use
-[this setup script][fluid-ubuntu-setup-gist] instead.
-
-On Ubuntu you can install those with the following command:
-```
-sudo apt install git cmake extra-cmake-modules
-```
 
 Start with cloning the repository:
 ```
@@ -61,39 +51,20 @@ mkdir build  # create a build directory
 cd build     # and switch to it
 ```
 
-Now we're running `cmake` to generate our Makefiles:
+Now we're running `qmake` to generate our Makefiles:
 ```
-cmake ..
+qmake ..
 ```
 There are a bunch of options you can specify according to your environment:
- * `-DCMAKE_PREFIX_PATH` Specify the path to the cmake files of your Qt installation
-  (e.g `~/Qt/5.X/gcc_64/lib/cmake`)
- * `-DKDE_INSTALL_QMLDIR=/path/to/install/qml/` (e.g. `~/Qt/5.X/gcc_64/qml`)
- * `-DCMAKE_INSTALL_PREFIX=/path/to/install` (for example, `/opt/liri` or `/usr`)
- * `-DCMAKE_BUILD_TYPE=<build_type>`, where `<build_type>` is one of:
-   * **Debug:** debug build
-   * **Release:** release build
-   * **RelWithDebInfo:** release build with debugging information
+  * `LIRI_INSTALL_PREFIX=/path/to/install` (for example `/opt/liri` or `/usr`)
+  * `CONFIG+=debug` if you want a debug build
+  * `CONFIG+=install_under_qt` to install plugins and QML modules inside Qt
 
-This might feel a bit overwhelming for now, so let's concentrate on the most
-common use cases.
-If you're going to use a Qt installation provided by your system:
+For development you will probably want to install Fluid under Qt:
 ```
-cmake .. -DKDE_INSTALL_USE_QT_SYS_PATHS=ON \
-         -DCMAKE_BUILD_TYPE=Debug   # For debugging
+cmake .. CONFIG+=install_under_qt \
+         CONFIG+=debug   # For debugging
 ```
-If you're using a custom installation (e.g. the installation provided by the
-online installer):
-```
-cmake .. \  # Path to source
-      -DCMAKE_PREFIX_PATH=<qt_install_dir>/<qt_platform>/lib/cmake \
-      -DKDE_INSTALL_QMLDIR=<qt_install_dir>/<qt_platform>/qml \
-      -DCMAKE_BUILD_TYPE=Debug  # For debugging
-```
-With `DCMAKE_PREFIX_PATH` you make sure that `cmake` finds the cmake files
-provided by Qt (e.g `~/Qt/5.X/gcc_64/lib/cmake`). With `DKDE_INSTALL_QMLDIR`
-you set the install path of generated
-QML and object files (e.g. `~/Qt/5.X/gcc_64/qml`).
 
 Finally, we build and install everything to our system:
 ```
