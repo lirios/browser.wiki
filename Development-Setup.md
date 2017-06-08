@@ -62,7 +62,7 @@ There are a bunch of options you can specify according to your environment:
 
 For development you will probably want to install Fluid under Qt:
 ```
-cmake .. CONFIG+=install_under_qt \
+qmake .. CONFIG+=install_under_qt \
          CONFIG+=debug   # For debugging
 ```
 
