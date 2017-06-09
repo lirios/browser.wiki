@@ -41,6 +41,9 @@ Once done, open QtCreator and open the file `browser.qbs`. This is
 the main project file.
 QtCreator will then guide you through creating a build kit.
 
+Make sure you add `project.withFluid: true` to `Projects > Build Settings > Build Steps > Properties`:
+![QtCreator project configuration](images/qtcreator_project_config.png)
+
 Now, simply press the green run button and the project should build and run.
 
 Liri Browser uses [Qbs](http://doc.qt.io/qbs/) as build system. If you want to learn more about Qbs, please read the [Qbs manual](http://doc.qt.io/qbs/index.html),
