@@ -6,7 +6,7 @@ This guide leads you through setting up your development environment.
 Liri Browser builds upon a certain set of dependencies you need to
 install in order to hack on it:
 
-### 1. Qt
+### Qt
 [Qt][qt-io] is a framework for cross-platform application development and
 device creation. If you're on GNU/Linux, your distribution most probably
 provides Qt packages. Some distributions like Ubuntu or Debian unfortunately
@@ -21,59 +21,6 @@ required submodules which you will also find in the
 want to make sure to install it as well.
 When using the online installer, make sure the option to install
 QtWebEngine is selected.
-After installing Qt, you also need to build and install some additional
-libraries:
-
-### 2. Fluid
-[Fluid][fluid-github] is a collection of cross-platform QtQuick components for
-building fluid and dynamic applications. Fluid not only provides fundamental
-user interface components the browser builds upon but offers a decent set
-of useful helper classes which make your life easier.
-You will have to build fluid yourself on your development machine.
-
-Start with cloning the repository:
-```
-git clone https://github.com/lirios/fluid
-cd fluid  # and switch to the directory
-```
-
-Liri Browser uses some of Google's Material Design icons. Fluid offers a
-nice way to install them. Go on and run:
-```
-./scripts/fetch_icons.sh
-```
-This will clone the Google repository holding the icons and
-copy the SVG icons into the icons directory.
-
-Let's prepare to actually build the library components:
-```
-mkdir build  # create a build directory
-cd build     # and switch to it
-```
-
-Now we're running `qmake` to generate our Makefiles:
-```
-qmake ..
-```
-There are a bunch of options you can specify according to your environment:
-  * `LIRI_INSTALL_PREFIX=/path/to/install` (for example `/opt/liri` or `/usr`)
-  * `CONFIG+=debug` if you want a debug build
-  * `CONFIG+=install_under_qt` to install plugins and QML modules inside Qt
-
-For development you will probably want to install Fluid under Qt:
-```
-qmake .. CONFIG+=install_under_qt \
-         CONFIG+=debug   # For debugging
-```
-
-Finally, we build and install everything to our system:
-```
-make
-make install  # use sudo if necessary
-```
-
-You'll find further information about the setup process for Fluid in the
-[relevant section of its readme][fluid-github-installation].
 
 ## Build and Development Setup
 Now to the subject in hand: Let's get ready for hacking on the browser.
@@ -83,31 +30,24 @@ mkdir -p ~/dev/liri/  # Choose a custom project directory
 cd ~/dev/liri/        # keeping everything organized
 ```
 
-First, we need to get a clone of the code base:
+First, we need to get a clone of the code base. Make sure to use the 
+`--recursive` flag with `git clone` to clone and initialize all
+submodules:
 ```
-git clone https://github.com/lirios/browser
+git clone --recursive https://github.com/lirios/browser
 cd browser    # and switch to the directory
 ```
-
-Once done, open QtCreator and open the file `liri-browser.pro`. This is
+Once done, open QtCreator and open the file `browser.qbs`. This is
 the main project file.
 QtCreator will then guide you through creating a build kit.
 
 Now, simply press the green run button and the project should build and run.
 
-You can perform the same steps in the command line as well:
-```
-mkdir build && cd build
-qmake ..
-make
-```
-If you're using a custom Qt installation, remember to specify the complete
-path to qmake, e.g.:
-```
-~/Qt/5.X/gcc_64/bin/qmake ..
-```
-You'll find further information in the
-[relevant readme section][liri-browser-github-build].
+Liri Browser uses [Qbs](http://doc.qt.io/qbs/) as build system. If you want to learn more about Qbs, please read the [Qbs manual](http://doc.qt.io/qbs/index.html),
+especially the [setup guide](http://doc.qt.io/qbs/configuring.html) and how to install artifacts
+from the [installation guide](http://doc.qt.io/qbs/installing-files.html).
+
+You can perform the same steps in the command line as well. For that, please refer to the [relevant readme section][liri-browser-github-build].
 
 That's it!
 
