@@ -39,7 +39,6 @@ First, we need to get a clone of the code base. Make sure to use the
 submodules:
 ```
 git clone --recursive https://github.com/lirios/browser
-cd browser    # and switch to the directory
 ```
 Once done, open QtCreator and open the file `browser.qbs`. This is
 the main project file.
