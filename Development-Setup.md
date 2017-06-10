@@ -23,6 +23,9 @@ want to make sure to install it as well.
 When using the online installer, make sure the option to install
 QtWebEngine is selected.
 
+### Fluid
+[Fluid][fluid-gh] is a collection of cross-platform QtQuick components for building fluid and dynamic applications. Fluid not only provides fundamental user interface components the browser builds upon but offers a decent set of useful helper classes which make your life easier. As Fluid is already bundled as Git submodule with the Browser repository, you don't need to worry about setting it up.
+
 ### Windows notes
 To build Liri Browser on Windows you need to have 
 Microsoft Visual Studio 2015 and the Windows 10 SDK installed. 
@@ -65,6 +68,7 @@ If you run into any problems, don't hesitate to [get in touch][wiki-contact].
 [qt-io-ide]: https://www.qt.io/ide/
 [qt-io-downloads]: https://www.qt.io/download-open-source/
 [readme-dependencies]: https://github.com/lirios/browser#dependencies
+[fluid-gh]: https://github.com/lirios/fluid
 [msdn-wsl]: https://msdn.microsoft.com/en-us/commandline/wsl/about
 [git-scm-com]: https://git-scm.com/
 [qtwebengine-qt-code]: http://code.qt.io/cgit/qt/qtwebengine.git/
