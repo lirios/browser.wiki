@@ -74,7 +74,7 @@ the main project file.
 QtCreator will then guide you through creating a build kit.
 
 If you're on GNU/Linux, make sure you add `project.withFluid:true` to `Projects > Build Settings > Build Steps > Properties`:
-![QtCreator project configuration](images/qtcreator_project_config.png)
+![QtCreator project configuration](images/qtcreator_project_config_linux.png)
 This step is not required if you are using Windows or macOS.
 
 Now, simply press the green run button and the project should build and run.
