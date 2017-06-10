@@ -33,7 +33,8 @@ As Fluid is already bundled as Git submodule with the Browser repository,
 
 ### Windows notes
 To build Liri Browser on Windows you need to have 
-Microsoft Visual Studio 2015 and the Windows 10 SDK installed. 
+Microsoft Visual Studio 2015 and the Windows 10 SDK installed.
+This is necessary because QtWebEngine only supports this configuration.
 To clone the repository, you  need to have [Git][git-scm-com] installed.
 If you are familiar with GNU/Linux tools you might want to use
 [Bash on Ubuntu on Windows][msdn-wsl] instead of Git for Windows
