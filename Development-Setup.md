@@ -48,6 +48,7 @@ Now to the subject in hand: Let's get ready for hacking on the browser.
 It is recommended to start by creating a directory for Liri development:
 ```sh
 mkdir -p ~/Dev/Liri/
+cd ~/Dev/Liri  # ... and change the directory
 ```
 ---
 
