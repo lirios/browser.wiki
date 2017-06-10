@@ -73,9 +73,18 @@ Once done, open QtCreator and open the file `browser.qbs`. This is
 the main project file.
 QtCreator will then guide you through creating a build kit.
 
+### GNU/Linux notes
 If you're on GNU/Linux, make sure you add `project.withFluid:true` to `Projects > Build Settings > Build Steps > Properties`:
 ![QtCreator project configuration](images/qtcreator_project_config_linux.png)
 This step is not required if you are using Windows or macOS.
+
+---
+
+### Windows notes
+Make sure to use the correct build kit (`Desktop Qt 5.X.Y MSVC2015` to build with Microsoft Visual Studio 2015):
+![QtCreator project configuration](images/qtcreator_project_config_windows.png)
+
+---
 
 Now, simply press the green run button and the project should build and run.
 
