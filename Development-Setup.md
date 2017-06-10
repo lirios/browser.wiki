@@ -10,7 +10,8 @@ install in order to hack on it:
 [Qt][qt-io] is a framework for cross-platform application development and
 device creation. If you're on GNU/Linux, your distribution most probably
 provides Qt packages. Some distributions like Ubuntu or Debian unfortunately
-often ship with older versions for stability reasons. If that's the case,
+often ship with older versions for stability reasons.
+If that's the case or you're running Windows or macOS,
 you are most probably best of with using the official packages provided
 by the Qt Company, so head over to their [download page][qt-io-downloads].
 Make sure you install at least the minimum required version (check the
@@ -22,13 +23,16 @@ want to make sure to install it as well.
 When using the online installer, make sure the option to install
 QtWebEngine is selected.
 
+### Windows notes
+To build Liri Browser on Windows you need to have 
+Microsoft Visual Studio 2015 and the Windows 10 SDK installed. 
+To clone the repository, you  need to have [Git][git-scm-com] installed.
+If you are familiar with GNU/Linux tools you might want to use
+[Bash on Ubuntu on Windows][msdn-wsl] instead of Git for Windows
+for a better experience.
+
 ## Build and Development Setup
 Now to the subject in hand: Let's get ready for hacking on the browser.
-
-```
-mkdir -p ~/dev/liri/  # Choose a custom project directory
-cd ~/dev/liri/        # keeping everything organized
-```
 
 First, we need to get a clone of the code base. Make sure to use the 
 `--recursive` flag with `git clone` to clone and initialize all
@@ -41,8 +45,9 @@ Once done, open QtCreator and open the file `browser.qbs`. This is
 the main project file.
 QtCreator will then guide you through creating a build kit.
 
-Make sure you add `project.withFluid:true` to `Projects > Build Settings > Build Steps > Properties`:
+If you're on GNU/Linux, make sure you add `project.withFluid:true` to `Projects > Build Settings > Build Steps > Properties`:
 ![QtCreator project configuration](images/qtcreator_project_config.png)
+This step is not required if you are using Windows or macOS.
 
 Now, simply press the green run button and the project should build and run.
 
@@ -61,13 +66,8 @@ If you run into any problems, don't hesitate to [get in touch][wiki-contact].
 [qt-io-ide]: https://www.qt.io/ide/
 [qt-io-downloads]: https://www.qt.io/download-open-source/
 [readme-dependencies]: https://github.com/lirios/browser#dependencies
-[fluid-github]: https://github.com/lirios/fluid
-[fluid-github-installation]: https://github.com/lirios/fluid#system-wide-installation
-[fluid-ubuntu-setup-gist]: https://gist.github.com/tim-sueberkrueb/bc60f3318878d6889622237cd19fc9db
-[ecm-docs]: https://api.kde.org/ecm/manual/ecm.7.html
+[msdn-wsl]: https://msdn.microsoft.com/en-us/commandline/wsl/about
 [git-scm-com]: https://git-scm.com/
-[cmake-org]: https://cmake.org/
-[oxide-launchpad]: https://launchpad.net/oxide
 [qtwebengine-qt-code]: http://code.qt.io/cgit/qt/qtwebengine.git/
 [liri-browser-github-build]: https://github.com/lirios/browser#build
 [wiki-contact]: Contact
