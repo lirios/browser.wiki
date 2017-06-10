@@ -34,15 +34,35 @@ If you are familiar with GNU/Linux tools you might want to use
 [Bash on Ubuntu on Windows][msdn-wsl] instead of Git for Windows
 for a better experience.
 
+---
+
 ## Build and Development Setup
 Now to the subject in hand: Let's get ready for hacking on the browser.
 
-First, we need to get a clone of the code base. Make sure to use the 
+### GNU/Linux notes
+It is recommended to start by creating a directory for Liri development:
+```sh
+mkdir -p ~/Dev/Liri/
+```
+---
+
+### Windows notes
+If you decided to use [Bash on Ubuntu on Windows][msdn-wsl], start by
+opening Bash on Ubuntu on Windows from the start menu. Then,
+navigate to a directory of your choice on the `C` drive:
+```sh
+cd /mnt/c  # This is where the C drive is mounted to in Ubuntu on Windows
+cd Users/You/Dev/Liri  # Or wherever you want to clone the repository to.
+```
+---
+
+We need to get a clone of the source code repository. Make sure to use the 
 `--recursive` flag with `git clone` to clone and initialize all
 submodules:
 ```
 git clone --recursive https://github.com/lirios/browser
 ```
+
 Once done, open QtCreator and open the file `browser.qbs`. This is
 the main project file.
 QtCreator will then guide you through creating a build kit.
