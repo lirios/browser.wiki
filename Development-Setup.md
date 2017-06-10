@@ -24,7 +24,12 @@ When using the online installer, make sure the option to install
 QtWebEngine is selected.
 
 ### Fluid
-[Fluid][fluid-gh] is a collection of cross-platform QtQuick components for building fluid and dynamic applications. Fluid not only provides fundamental user interface components the browser builds upon but offers a decent set of useful helper classes which make your life easier. As Fluid is already bundled as Git submodule with the Browser repository, you don't need to worry about setting it up.
+[Fluid][fluid-gh] is a collection of cross-platform QtQuick components 
+for building fluid and dynamic applications. Fluid not only provides 
+fundamental user interface components the browser builds upon but offers 
+a decent set of useful helper classes which make your life easier. 
+As Fluid is already bundled as Git submodule with the Browser repository,
+ you don't need to worry about setting it up.
 
 ### Windows notes
 To build Liri Browser on Windows you need to have 
